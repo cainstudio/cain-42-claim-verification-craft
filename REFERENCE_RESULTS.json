@@ -1,0 +1,227 @@
+{
+ "note": "Run by the vendor in a sandbox without network or private files. Not an independent run.",
+ "summary": {
+  "kit": "2.1.0",
+  "mode": "full",
+  "bundles": 17,
+  "PASS": 15,
+  "PARTIAL": 0,
+  "UNSUPPORTED": 0,
+  "BLOCKED": 0,
+  "FAIL": 2,
+  "verifiers_run_ok": 15,
+  "ledger": "verified",
+  "python": "3.14.4"
+ },
+ "results": [
+  {
+   "bundle": "b1r-second-order-replication-2026-11-30",
+   "seal": "OMEGA-000001015",
+   "listing": "MANIFEST.json",
+   "files_verified": 6,
+   "verifier": "verify_b1r_offline.py",
+   "tail": "B1R OK \u00b7 INFORMATIVE_NULL \u00b7 n=16 \u00b7 effect +0.001555 \u00b7 MDE 0.016734 \u00b7 P1-X2 +0.005084",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.16
+  },
+  {
+   "bundle": "b1r2-independent-replication-2026-11-30",
+   "seal": "OMEGA-000001018",
+   "listing": "MANIFEST.json",
+   "files_verified": 6,
+   "verifier": "verify_b1r2_offline.py",
+   "tail": "B1R2 OK \u00b7 INFORMATIVE_NULL \u00b7 n=16 \u00b7 effect +0.005028 \u00b7 MDE 0.014380 \u00b7 P1-X2 -0.007904",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.18
+  },
+  {
+   "bundle": "bar1-sesoi-asymmetry-2026-11-30",
+   "seal": "OMEGA-000001065",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_bar1_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.21
+  },
+  {
+   "bundle": "e447-r-2026-11-27",
+   "seal": "OMEGA-000000660",
+   "listing": "MANIFEST.json",
+   "files_verified": 20,
+   "verifier": "verify_e447r_offline.py",
+   "tail": "OK 39/39  verdict=REVIEWER_KIT_READY",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.23
+  },
+  {
+   "bundle": "e447m-endpoint-resolution-2026-11-27",
+   "seal": "OMEGA-000000661",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_e447m_offline.py",
+   "tail": "16/16 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
+  },
+  {
+   "bundle": "e449m-asymmetric-gap-2026-11-27",
+   "seal": "OMEGA-000000685",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_e449m_offline.py",
+   "tail": "15/15 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.09
+  },
+  {
+   "bundle": "e449q-reviewer-kit-sweep-2026-11-27",
+   "seal": "OMEGA-000000683",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_rpl5_offline.py",
+   "tail": "VALID REVIEWER_KIT_SWEEP_VERIFIED",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.11
+  },
+  {
+   "bundle": "frd-frontier-docket-2026-11-30",
+   "seal": "OMEGA-000001260",
+   "listing": "MANIFEST.json",
+   "files_verified": 11,
+   "verifier": "verify_frd_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.09
+  },
+  {
+   "bundle": "rsd-rsi-decidability-2026-11-30",
+   "seal": "OMEGA-000000995",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_rsd_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.59
+  },
+  {
+   "bundle": "rsi-kit-2-2026-11-30",
+   "seal": "OMEGA-000001067",
+   "listing": "MANIFEST.json",
+   "files_verified": 4,
+   "verifier": "verify_rsi_kit2.py",
+   "tail": "could not find the repository root (clawx-site/evidence)",
+   "verifier_state": "fail",
+   "state": "FAIL",
+   "reasons": [
+    "verifier_exit_1"
+   ],
+   "published_explanation": "a reviewer kit, not a study: it expects the vendor's clawx-site/evidence directory layout",
+   "seconds": 0.1
+  },
+  {
+   "bundle": "rsi-kit-3-2026-11-30",
+   "seal": "OMEGA-000001256",
+   "listing": "MANIFEST.json",
+   "files_verified": 45,
+   "verifier": "verify_rsi_kit3.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.81
+  },
+  {
+   "bundle": "rvp-reviewer-packet-2026-11-29",
+   "seal": "OMEGA-000000846",
+   "listing": "MANIFEST.json",
+   "files_verified": 125,
+   "verifier": "verify_rvp_offline.py",
+   "tail": "FDC OK: 5 members, 4 supported, 1 preserved negative",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 11.38
+  },
+  {
+   "bundle": "sia12m-pilot-audit-2026-11-30",
+   "seal": "OMEGA-000001183",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_sia12m_offline.py",
+   "tail": "}",
+   "verifier_state": "fail",
+   "state": "FAIL",
+   "reasons": [
+    "verifier_exit_1"
+   ],
+   "seconds": 0.12
+  },
+  {
+   "bundle": "sia19v-mutation-audit-2026-11-30",
+   "seal": "OMEGA-000001255",
+   "listing": "MANIFEST.json",
+   "files_verified": 8,
+   "verifier": "verify_sia19v_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.76
+  },
+  {
+   "bundle": "sia20m-guard-audit-2026-11-30",
+   "seal": "OMEGA-000001261",
+   "listing": "MANIFEST.json",
+   "files_verified": 10,
+   "verifier": "verify_sia20m_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.1
+  },
+  {
+   "bundle": "sia21a-alias-gate-2026-11-30",
+   "seal": "OMEGA-000001312",
+   "listing": "MANIFEST.json",
+   "files_verified": 9,
+   "verifier": "verify_sia21a_offline.py",
+   "tail": "}",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 0.11
+  },
+  {
+   "bundle": "xir-clean-room-replication-2026-11-30",
+   "seal": "OMEGA-000001325",
+   "listing": "MANIFEST.json",
+   "files_verified": 7,
+   "verifier": "verify_xir_offline.py",
+   "tail": "0 failed check(s)",
+   "verifier_state": "ok",
+   "state": "PASS",
+   "reasons": [],
+   "seconds": 2.62
+  }
+ ]
+}
